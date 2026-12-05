@@ -2329,7 +2329,7 @@ public class MusicTagService(
                 {
                     IncludeItemTypes = [BaseItemKind.Audio],
                     Parent = album,
-                    Recursive = false
+                    Recursive = true
                 };
 
                 var songs = _libraryManager.GetItemsResult(songsQuery).Items.OfType<Audio>().ToList();
